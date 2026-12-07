@@ -1,0 +1,19 @@
+{
+    "test": [
+        "test-00000-of-00003-e9adadb4799f44d3.parquet",
+        "test-00001-of-00003-7ea98873fc919813.parquet",
+        "test-00002-of-00003-1628308435019820.parquet"
+    ],
+    "train": [
+        "train-00000-of-00007-f2d0e9ef9f022d38.parquet",
+        "train-00001-of-00007-47d8e0220bf6c933.parquet",
+        "train-00002-of-00007-7fb5037c4c5da7be.parquet",
+        "train-00003-of-00007-74b9b7b81cc55f90.parquet",
+        "train-00004-of-00007-77eea90af4a55dce.parquet",
+        "train-00005-of-00007-5332ec423be520bd.parquet",
+        "train-00006-of-00007-637a58c700b604af.parquet",
+        "validation-00000-of-00003-90a5518d26493b67.parquet",
+        "validation-00001-of-00003-cbfe947a3418595c.parquet",
+        "validation-00002-of-00003-9ec816895bd3bc20.parquet"
+    ]
+}
