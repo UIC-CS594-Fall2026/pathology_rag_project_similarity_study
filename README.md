@@ -12,9 +12,11 @@ Pathology images contain rich visual information but often have limited descript
 
 The goal of this programming project is to investigate whether existing image descriptions, combined with vector similarity search and retrieval-augmented generation (RAG), can provide useful descriptive information about pathology images.
 
-In this project, I implement a RAG system. Given an input image, the system generates a summary which is compared against the ground truth (by embedding both the generated summary and the summary from the ground truth)
+In this project, I implement a RAG system. Given an input image, the system generates a summary which is compared against the ground truth summary using cosie distance after embedding using PLIP to determine its effectiveness.=
 
-## Video Link: https://uofi.box.com/s/ob44m46mxq2ml9onqawto3th3y2ldgjj
+ (by embedding both the generated summary and the summary from the ground truth)
+
+### Video Link: https://uofi.box.com/s/ob44m46mxq2ml9onqawto3th3y2ldgjj
 
 ## Suggested Resources
 
