@@ -14,6 +14,8 @@ The goal of this programming project is to investigate whether existing image de
 
 In this project, I implement a RAG system. Given an input image, the system generates a summary which is compared against the ground truth (by embedding both the generated summary and the summary from the ground truth)
 
+## Video Link: https://uofi.box.com/s/ob44m46mxq2ml9onqawto3th3y2ldgjj
+
 ## Suggested Resources
 
 **Dataset: PathVQA**
